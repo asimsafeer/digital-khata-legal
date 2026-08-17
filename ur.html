@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رازداری کی پالیسی — ڈیجیٹل کھاتہ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf9f7; --fg:#1c1b1a; --muted:#5b5750; --accent:#0f6a4c; --card:#ffffff; --border:#e8e4dd;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#15130f; --fg:#f1efe9; --muted:#a89f8f; --accent:#3fcf9a; --card:#1e1c17; --border:#2c2820; }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+    line-height:2.1;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:48px 20px 96px;}
+  header{margin-bottom:36px;}
+  .eyebrow{color:var(--accent); font-weight:600; font-size:14px;}
+  h1{font-size:34px; margin:8px 0 4px;}
+  .meta{color:var(--muted); font-size:15px;}
+  .langs{margin-top:16px; font-size:15px;}
+  .langs a{color:var(--accent); text-decoration:none; font-weight:600;}
+  .langs a:hover{text-decoration:underline;}
+  section{margin:32px 0;}
+  h2{font-size:22px; margin:0 0 12px;}
+  p, li{color:var(--fg); font-size:18px;}
+  ul{padding-inline-start:28px;}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 24px;}
+  a{color:var(--accent);}
+  footer{margin-top:56px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:14px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">ڈیجیٹل کھاتہ</div>
+    <h1>رازداری کی پالیسی</h1>
+    <div class="meta">آخری تجدید: 17 اگست 2026</div>
+    <div class="langs">🇵🇰 اردو &nbsp;·&nbsp; <a href="index.html">Read in English</a></div>
+  </header>
+
+  <section class="card">
+    <p>ڈیجیٹل کھاتہ ("ایپ"، "ہم") ایک ڈیجیٹل کھاتہ (ادھار) ایپ ہے جسے <strong>GrokLayer</strong> نے
+    دکانداروں اور چھوٹے کاروباروں کے لیے تیار کیا ہے۔ یہ پالیسی بتاتی ہے کہ ایپ کون سی معلومات جمع
+    کرتی ہے، انہیں کیسے استعمال کیا جاتا ہے، اور آپ کے پاس کیا اختیارات ہیں۔ ڈیجیٹل کھاتہ استعمال
+    کرکے آپ ان طریقوں سے اتفاق کرتے ہیں۔</p>
+  </section>
+
+  <section>
+    <h2>1. ہم کون سی معلومات جمع کرتے ہیں</h2>
+    <div class="card">
+      <p><strong>اکاؤنٹ کی معلومات۔</strong> سائن اِن کے لیے ہم آپ کا فون نمبر جمع کرتے ہیں اور
+      Firebase Authentication (Google) کے ذریعے ون-ٹائم پاس ورڈ (OTP) سے اس کی تصدیق کرتے ہیں۔
+      اکاؤنٹ بنانے کے لیے پاس ورڈ یا ای میل کی ضرورت نہیں۔</p>
+      <p><strong>کاروباری اور کھاتے کا ڈیٹا۔</strong> آپ کی دکان کی تفصیلات، اور آپ کے شامل کردہ
+      گاہکوں اور سپلائرز ("پارٹیز") کے نام، فون نمبر، پتے، اور لین دین کا ریکارڈ آپ کے آلے پر ایک
+      خفیہ کردہ (encrypted) مقامی ڈیٹابیس میں محفوظ کیا جاتا ہے۔ یہ ڈیٹا آپ کے نجی Firebase اکاؤنٹ
+      میں محفوظ ٹرانسمیشن کے ذریعے بیک اپ ہوتا ہے تاکہ آلہ بدلنے پر آپ کا ڈیٹا ضائع نہ ہو — یہ کبھی
+      اشتہارات کے لیے استعمال یا کسی کو فروخت نہیں کیا جاتا۔</p>
+      <p><strong>رابطے (اختیاری)۔</strong> اگر آپ کانٹیکٹس کی اجازت دیتے ہیں، تو ایپ آپ کے آلے کے
+      رابطوں سے فون نمبر صرف اس لیے پڑھتی ہے تاکہ پارٹیز جلدی شامل کی جا سکیں اور نقل بننے سے بچا
+      جا سکے۔ یہ ملاپ آپ کے آلے پر ہی ہوتا ہے؛ رابطے ہمارے سرورز پر اپ لوڈ نہیں کیے جاتے۔</p>
+      <p><strong>تشخیصی اور استعمال کا ڈیٹا۔</strong> ہم Crashlytics (اور اختیاری طور پر Sentry)
+      استعمال کرتے ہیں تاکہ کریش رپورٹس موصول ہوں اور خرابیاں دور کی جا سکیں، اور ایک رازداری-محفوظ
+      تجزیاتی نظام یہ سمجھنے کے لیے کہ کون سے فیچرز استعمال ہو رہے ہیں۔ تجزیاتی واقعات میں کبھی
+      آپ کا نام، فون نمبر، کھاتے کی رقوم، یا گاہک کی شناخت شامل نہیں ہوتی۔</p>
+      <p><strong>آلے کی معلومات۔</strong> مطابقت اور بدسلوکی (abuse) روکنے کے لیے (مثلاً Google Play
+      Integrity / Apple App Attest کے ذریعے) بنیادی آلہ ڈیٹا (ماڈل، OS ورژن، ایپ ورژن) جمع کیا جاتا ہے۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. ہم معلومات کیسے استعمال کرتے ہیں</h2>
+    <div class="card">
+      <ul>
+        <li>آپ کا اکاؤنٹ بنانے، محفوظ رکھنے، اور OTP کے ذریعے شناخت کی تصدیق کے لیے۔</li>
+        <li>بنیادی کھاتہ، یاد دہانی، اور رپورٹنگ کی سہولیات فراہم کرنے کے لیے۔</li>
+        <li>آپ کے اپنے آلات کے درمیان ڈیٹا بیک اپ اور ہم آہنگ (sync) کرنے کے لیے۔</li>
+        <li>آپ کی درخواست پر یوٹیلیٹی/اکاؤنٹ اطلاعات بھیجنے کے لیے (مثلاً کسی منتخب پارٹی کو
+          واٹس ایپ یا SMS ادائیگی یاد دہانی) — کبھی غیر مطلوبہ مارکیٹنگ کے لیے نہیں۔</li>
+        <li>کریش کی تشخیص، خرابیاں دور کرنے، اور ایپ کی کارکردگی بہتر بنانے کے لیے۔</li>
+        <li>دھوکہ دہی، بدسلوکی، یا غیر مجاز رسائی کا پتہ لگانے اور روکنے کے لیے۔</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. ڈیٹا کا ذخیرہ اور تحفظ</h2>
+    <div class="card">
+      <p>آپ کا کھاتہ مقامی طور پر ایک خفیہ کردہ ڈیٹابیس (SQLCipher) میں محفوظ ہوتا ہے اور، اختیاری
+      طور پر، Firebase (Google Cloud انفراسٹرکچر) میں ایک خفیہ کردہ بیک اپ کے طور پر، جو معیاری
+      ٹرانسپورٹ خفیہ کاری سے محفوظ ہے۔ آپ ایپ کو PIN یا بایومیٹرک لاک (فیس آئی ڈی / فنگر پرنٹ) سے
+      اضافی تحفظ دے سکتے ہیں، جس کی تصدیق آپ کے آلے پر ہی ہوتی ہے اور یہ کبھی فون سے باہر نہیں جاتی۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. معلومات کا اشتراک</h2>
+    <div class="card">
+      <p>ہم آپ کا ڈیٹا فروخت نہیں کرتے اور نہ ہی تیسرے فریق کے اشتہارات کے لیے استعمال کرتے ہیں۔
+      ہم معلومات صرف ان کے ساتھ شیئر کرتے ہیں:</p>
+      <ul>
+        <li><strong>سروس فراہم کنندگان</strong> جو ہمارے معاہدے کے تحت ڈیٹا پراسیس کرتے ہیں —
+          فی الحال Google Firebase (تصدیق، بیک اپ، کریش رپورٹنگ، تجزیات) اور، اختیاری طور پر،
+          Sentry (کریش رپورٹنگ)۔</li>
+        <li><strong>آپ کی منتخب کردہ منزلیں</strong> — مثلاً جب آپ "یاد دہانی بھیجیں" پر ٹیپ کرکے
+          اپنے کھاتے کی کسی پارٹی کو پہلے سے تیار پیغام کے ساتھ واٹس ایپ یا SMS ایپ کھولتے ہیں۔</li>
+        <li><strong>قانونی حکام</strong>، صرف قانون کی طرف سے تقاضا کیے جانے پر۔</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. ڈیٹا کی برقراری اور حذف کرنا</h2>
+    <div class="card">
+      <p>آپ کا کھاتہ ڈیٹا اس وقت تک محفوظ رہتا ہے جب تک آپ اسے حذف نہ کریں۔ آپ ایپ میں کسی بھی وقت
+      انفرادی ریکارڈ حذف کر سکتے ہیں، یا <strong>Settings → Account → Delete Account</strong> سے
+      اپنا اکاؤنٹ اور اس سے منسلک تمام ڈیٹا مستقل طور پر حذف کر سکتے ہیں۔ آپ ای میل کے ذریعے بھی
+      حذف کرنے کی درخواست کر سکتے ہیں (نیچے رابطہ دیکھیں)؛ ہم تصدیق شدہ درخواستوں پر 30 دنوں کے
+      اندر عمل کریں گے۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. آپ کے حقوق</h2>
+    <div class="card">
+      <p>آپ کے مقام کے لحاظ سے، آپ کو اپنے ذاتی ڈیٹا تک رسائی، اس کی تصحیح، برآمد (export)، یا حذف
+      کرنے، اور کسی بھی وقت اپنے آلے کی ایپ اجازتوں کی ترتیبات کے ذریعے رضامندی (مثلاً کانٹیکٹس
+      تک رسائی) واپس لینے کا حق حاصل ہو سکتا ہے۔ ان میں سے کسی بھی حق کا استعمال کرنے کے لیے ہم
+      سے رابطہ کریں۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>7. بچوں کی رازداری</h2>
+    <div class="card">
+      <p>ڈیجیٹل کھاتہ ایک کاروباری آلہ ہے اور 13 سال سے کم عمر بچوں کے لیے نہیں بنایا گیا۔ ہم
+      دانستہ طور پر بچوں کی ذاتی معلومات جمع نہیں کرتے۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>8. اس پالیسی میں تبدیلیاں</h2>
+    <div class="card">
+      <p>ایپ کی ترقی کے ساتھ ہم اس پالیسی کو اپ ڈیٹ کر سکتے ہیں۔ اہم تبدیلیوں کی صورت میں اوپر
+      دی گئی "آخری تجدید" کی تاریخ اپ ڈیٹ کی جائے گی، اور جہاں ضروری ہو، ایپ کے اندر مطلع کیا جائے گا۔</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>9. ہم سے رابطہ کریں</h2>
+    <div class="card">
+      <p>اس پالیسی یا اپنے ڈیٹا کے بارے میں سوالات؟ ای میل کریں:
+      <a href="mailto:asimsafeer75@gmail.com">asimsafeer75@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 GrokLayer · ڈیجیٹل کھاتہ &nbsp;·&nbsp; <a href="index.html">English</a>
+  </footer>
+</div>
+</body>
+</html>

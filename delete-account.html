@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Your Account — Digital Khata</title>
+<style>
+  :root{
+    --bg:#faf9f7; --fg:#1c1b1a; --muted:#5b5750; --accent:#0f6a4c; --card:#ffffff; --border:#e8e4dd; --danger:#b3261e; --danger-bg:#fdf1f0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#15130f; --fg:#f1efe9; --muted:#a89f8f; --accent:#3fcf9a; --card:#1e1c17; --border:#2c2820; --danger:#ff6b60; --danger-bg:#241412; }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:48px 20px 96px;}
+  header{margin-bottom:36px;}
+  .eyebrow{color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.08em; text-transform:uppercase;}
+  h1{font-size:32px; margin:8px 0 4px; letter-spacing:-0.02em;}
+  .meta{color:var(--muted); font-size:14px;}
+  .langs{margin-top:16px; font-size:14px;}
+  .langs a{color:var(--accent); text-decoration:none; font-weight:600;}
+  .langs a:hover{text-decoration:underline;}
+  section{margin:32px 0;}
+  h2{font-size:20px; margin:0 0 12px; letter-spacing:-0.01em;}
+  p, li{color:var(--fg); font-size:15.5px;}
+  ul{padding-inline-start:20px;}
+  ol{padding-inline-start:22px;}
+  ol li{margin:6px 0;}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px 22px;}
+  .warn{background:var(--danger-bg); border:1px solid var(--danger); border-radius:12px; padding:16px 20px; color:var(--danger); font-weight:600; font-size:14.5px;}
+  a{color:var(--accent);}
+  .btn{display:inline-block; margin-top:10px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:10px 18px; border-radius:8px; font-size:14.5px;}
+  table{width:100%; border-collapse:collapse; font-size:14.5px;}
+  th, td{text-align:start; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top;}
+  th{color:var(--muted); font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.04em;}
+  footer{margin-top:56px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Digital Khata · by GrokLayer</div>
+    <h1>Delete Your Account &amp; Data</h1>
+    <div class="meta">Last updated: August 19, 2026</div>
+    <div class="langs">🇬🇧 English &nbsp;·&nbsp; <a href="delete-account-ur.html">اردو میں پڑھیں (Read in Urdu)</a> &nbsp;·&nbsp; <a href="index.html">Privacy Policy</a></div>
+  </header>
+
+  <section class="card">
+    <p>This page explains how to request deletion of your <strong>Digital Khata</strong> account and
+    associated data, published by <strong>GrokLayer</strong>. You can delete your account directly
+    in the app, or by emailing us if you no longer have access to your device.</p>
+  </section>
+
+  <section>
+    <h2>Option 1 — Delete in the app (immediate)</h2>
+    <div class="card">
+      <ol>
+        <li>Open <strong>Digital Khata</strong> and sign in.</li>
+        <li>Go to <strong>Settings</strong>.</li>
+        <li>Tap <strong>Account</strong>.</li>
+        <li>Tap <strong>Delete Account</strong>.</li>
+        <li>Confirm by entering the OTP sent to your registered phone number.</li>
+      </ol>
+      <p>Your account and its cloud backup begin deletion immediately once confirmed.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Option 2 — Request by email (lost device / no app access)</h2>
+    <div class="card">
+      <p>Email us from the phone number or any contact detail associated with your account:</p>
+      <a class="btn" href="mailto:asimsafeer75@gmail.com?subject=Account%20Deletion%20Request%20-%20Digital%20Khata&body=Registered%20phone%20number%20(with%20country%20code)%3A%0AReason%20for%20request%20(optional)%3A">
+        Email asimsafeer75@gmail.com
+      </a>
+      <p style="margin-top:14px;">Include your registered phone number (with country code) so we
+      can verify the request. We may ask for additional verification to confirm you own the
+      account before deleting it.</p>
+    </div>
+  </section>
+
+  <div class="warn">⚠ Deleting your account is permanent. Your ledger, party records, and reports
+  cannot be recovered once deletion is complete — export any statements or reports you need first
+  (Reports → Export).</div>
+
+  <section>
+    <h2>What gets deleted, and what's retained</h2>
+    <div class="card">
+      <table>
+        <tr><th>Category</th><th>Deleted or retained</th></tr>
+        <tr>
+          <td>Sign-in identity (phone number, OTP/auth records)</td>
+          <td><strong>Deleted</strong> within 30 days of a confirmed request.</td>
+        </tr>
+        <tr>
+          <td>Ledger &amp; business data (parties, transactions, balances, notes, photos)</td>
+          <td><strong>Deleted</strong> from your device immediately, and from Firebase cloud
+          backups within 30 days.</td>
+        </tr>
+        <tr>
+          <td>Contacts used for party matching</td>
+          <td><strong>Not applicable</strong> — this matching happens on-device only and is never
+          uploaded, so there is nothing server-side to delete.</td>
+        </tr>
+        <tr>
+          <td>Crash reports &amp; privacy-safe analytics</td>
+          <td><strong>Retained</strong> up to 14 months. These records never contain your name,
+          phone number, ledger amounts, or customer identities (see Privacy Policy §1), so they
+          are not linked back to your identity once your account is deleted.</td>
+        </tr>
+        <tr>
+          <td>Records another shopkeeper holds about you (e.g. you're a party in someone else's
+          khata)</td>
+          <td><strong>Retained</strong> — that ledger belongs to the other business owner's
+          account, not yours. Contact them directly if you want your entry corrected or removed
+          from their records.</td>
+        </tr>
+        <tr>
+          <td>Records required by law (if any apply to your jurisdiction)</td>
+          <td><strong>Retained</strong> only for the legally mandated period, then deleted.</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div class="card">
+      <p>See the full <a href="index.html">Privacy Policy</a> for more detail, or email
+      <a href="mailto:asimsafeer75@gmail.com">asimsafeer75@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 GrokLayer · Digital Khata &nbsp;·&nbsp; <a href="delete-account-ur.html">اردو</a>
+  </footer>
+</div>
+</body>
+</html>
